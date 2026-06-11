@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Special Test Suite">
+
+    <test name="Run Special Test Methods">
+        <classes>
+            <!-- <class name="tests.LazadaTest">
+                <methods>
+                    <include name="addProductToCartSuccessfully"/>
+                </methods>
+            </class> -->
+
+            <class name="tests.AlertTest">
+                <methods>
+                    <include name="alertWithTextboxSuccessfully"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

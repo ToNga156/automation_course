@@ -1,0 +1,6 @@
+idNumber,firstName,lastName,streetAddress,city,state,zipCode,country
+1,John,Doe,123 Main St,Anytown,CA,12345,USA
+2,Jane,Smith,456 Elm St,Othertown,NY,67890,USA
+3,Alice,Johnson,789 Oak St,Sometown,TX,54321,USA
+4,Bob,Brown,321 Pine St,Anycity,FL,98765,USA
+5,Charlie,Davis,654 Cedar St,Othercity,WA,11223,USA

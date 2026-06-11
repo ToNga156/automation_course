@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="27.815" tests="3" skipped="0" failures="1" errors="0" timestamp="2026-06-08T13:56:50.621267800Z">
+<testcase classname="Interactions functionality" name="Handle drag and drop interactions successfully - #1.2" time="26.848">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for visibility of element found by By.xpath: //img[@id='mongoDB'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//img[@id='mongoDB']&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.52, fedcm:accounts: true, goog:processID: 9192, ms:edgeOptions: {debuggerAddress: localhost:64499}, msedge: {msedgedriverVersion: 149.0.4022.52 (ebf9b65f6b0d..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64499/devtoo..., se:cdpVersion: 149.0.4022.52, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce44a65bf7edf1a9c1c4ae24efbe0d4a">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //img[@id='mongoDB'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//img[@id='mongoDB']"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.52, fedcm:accounts: true, goog:processID: 9192, ms:edgeOptions: {debuggerAddress: localhost:64499}, msedge: {msedgedriverVersion: 149.0.4022.52 (ebf9b65f6b0d..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64499/devtoo..., se:cdpVersion: 149.0.4022.52, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce44a65bf7edf1a9c1c4ae24efbe0d4a
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.BasePage.waitForElementVisible(BasePage.java:42)
+	at pages.BasePage.getElement(BasePage.java:78)
+	at pages.InteractionsPage.dragAndDropItem(InteractionsPage.java:28)
+	at step_definitions.InteractionSteps.userDragsIntoDropArea(InteractionSteps.java:37)
+	at ✽.user drags "mongoDB" into drop area(file:///D:/Study/automation_course/Selenium_Cucumber/src/test/features/Interactions.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user opens Automation Testing demo site...............................passed
+Given user navigates to Drag and Drop page..................................passed
+When user drags "mongoDB" into drop area....................................failed
+Then "mongoDB" should be dropped successfully...............................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Interactions functionality" name="Handle drag and drop interactions successfully - #1.1" time="26.164">
+<system-out><![CDATA[
+Given user opens Automation Testing demo site...............................passed
+Given user navigates to Drag and Drop page..................................passed
+When user drags "angular" into drop area....................................passed
+Then "angular" should be dropped successfully...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Interactions functionality" name="Handle drag and drop interactions successfully - #1.3" time="24.206">
+<system-out><![CDATA[
+Given user opens Automation Testing demo site...............................passed
+Given user navigates to Drag and Drop page..................................passed
+When user drags "node" into drop area.......................................passed
+Then "node" should be dropped successfully..................................passed
+]]></system-out>
+</testcase>
+</testsuite>

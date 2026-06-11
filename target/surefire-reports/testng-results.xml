@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T20:56:48 GMT+07:00" name="Automation Suite" finished-at="2026-06-08T20:57:18 GMT+07:00" duration-ms="29849">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.ExecuteTest@77bd7fe7]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-08T20:56:48 GMT+07:00" name="Automation Tests" finished-at="2026-06-08T20:57:18 GMT+07:00" duration-ms="29849">
+      <class name="runner.ExecuteTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.ExecuteTest@77bd7fe7]" started-at="2026-06-08T20:56:48 GMT+07:00" name="setUpClass" finished-at="2026-06-08T20:56:50 GMT+07:00" duration-ms="2042" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@153d4abb]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.ExecuteTest@77bd7fe7]" started-at="2026-06-08T20:56:50 GMT+07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-08T20:57:17 GMT+07:00" duration-ms="26495" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Handle drag and drop interactions successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Interactions functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.ExecuteTest@77bd7fe7]" started-at="2026-06-08T20:56:50 GMT+07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-08T20:57:15 GMT+07:00" duration-ms="24618" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Handle drag and drop interactions successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Interactions functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.ExecuteTest@77bd7fe7]" started-at="2026-06-08T20:56:50 GMT+07:00" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-08T20:57:18 GMT+07:00" duration-ms="27177" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Handle drag and drop interactions successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Interactions functionality"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //img[@id='mongoDB'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//img[@id='mongoDB']"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.52, fedcm:accounts: true, goog:processID: 9192, ms:edgeOptions: {debuggerAddress: localhost:64499}, msedge: {msedgedriverVersion: 149.0.4022.52 (ebf9b65f6b0d..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64499/devtoo..., se:cdpVersion: 149.0.4022.52, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce44a65bf7edf1a9c1c4ae24efbe0d4a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //img[@id='mongoDB'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//img[@id='mongoDB']"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.52, fedcm:accounts: true, goog:processID: 9192, ms:edgeOptions: {debuggerAddress: localhost:64499}, msedge: {msedgedriverVersion: 149.0.4022.52 (ebf9b65f6b0d..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64499/devtoo..., se:cdpVersion: 149.0.4022.52, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce44a65bf7edf1a9c1c4ae24efbe0d4a
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at pages.BasePage.waitForElementVisible(BasePage.java:42)
+at pages.BasePage.getElement(BasePage.java:78)
+at pages.InteractionsPage.dragAndDropItem(InteractionsPage.java:28)
+at step_definitions.InteractionSteps.userDragsIntoDropArea(InteractionSteps.java:37)
+at ✽.user drags "mongoDB" into drop area(file:///D:/Study/automation_course/Selenium_Cucumber/src/test/features/Interactions.feature:10)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.ExecuteTest@77bd7fe7]" started-at="2026-06-08T20:57:18 GMT+07:00" name="tearDownClass" finished-at="2026-06-08T20:57:18 GMT+07:00" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.ExecuteTest -->
+    </test> <!-- Automation Tests -->
+  </suite> <!-- Automation Suite -->
+</testng-results>

@@ -1,0 +1,2 @@
+Scenario: Handle drag and drop interactions successfully
+Run Time: 22120 ms

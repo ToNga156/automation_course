@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="orders.xsd"?>
+
+<orders xmlns="http://example.com/orders" version="1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://example.com/orders orders.xsd">
+    <order id="ORD-2024-001" customerId="CUST-2024-A-001" status="completed" priority="high">
+        <orderInfo>
+            <orderDate>2024-01-15T10:30:00</orderDate>
+            <shipDate>2024-01-16T14:20:00</shipDate>
+            <deliveryDate>2024-01-18T09:15:00</deliveryDate>
+            <paymentMethod>Credit Card</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>John Anderson</name>
+            <email>john.anderson@email.com</email>
+            <phone>555-1001</phone>
+        </customer>
+        <shippingAddress>
+            <street>123 Commerce St</street>
+            <city>Boston</city>
+            <state>MA</state>
+            <zipCode>02101</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>123 Commerce St</street>
+            <city>Boston</city>
+            <state>MA</state>
+            <zipCode>02101</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-001" sku="LAP-DEL-001">
+                <name>Dell Laptop XPS 15</name>
+                <category>Electronics</category>
+                <quantity>1</quantity>
+                <unitPrice>1299.99</unitPrice>
+                <discount>0.10</discount>
+                <tax>104.00</tax>
+                <totalPrice>1273.99</totalPrice>
+            </item>
+            <item id="ITEM-002" sku="MOU-LOG-001">
+                <name>Logitech Wireless Mouse</name>
+                <category>Accessories</category>
+                <quantity>2</quantity>
+                <unitPrice>29.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>4.80</tax>
+                <totalPrice>64.78</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>1359.97</subtotal>
+            <discountAmount>130.00</discountAmount>
+            <taxAmount>108.80</taxAmount>
+            <shippingCost>15.00</shippingCost>
+            <grandTotal>1353.77</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>FedEx</carrier>
+            <trackingNumber>FDX1234567890</trackingNumber>
+            <method>Express</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-002" customerId="CUST-2024-B-002" status="processing" priority="medium">
+        <orderInfo>
+            <orderDate>2024-01-20T14:45:00</orderDate>
+            <shipDate>2024-01-21T10:00:00</shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>PayPal</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+
+        <customer>
+            <name>Sarah Martinez</name>
+            <email>sarah.martinez@email.com</email>
+            <phone>555-1002</phone>
+        </customer>
+
+        <shippingAddress>
+            <street>456 Market Ave</street>
+            <city>Cambridge</city>
+            <state>MA</state>
+            <zipCode>02138</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+
+        <billingAddress>
+            <street>789 Billing Rd</street>
+            <city>Cambridge</city>
+            <state>MA</state>
+            <zipCode>02139</zipCode>
+            <country>USA</country>
+        </billingAddress>
+
+        <items>
+            <item id="ITEM-003" sku="PHN-SAM-001">
+                <name>Samsung Galaxy S24</name>
+                <category>Electronics</category>
+                <quantity>1</quantity>
+                <unitPrice>899.99</unitPrice>
+                <discount>0.05</discount>
+                <tax>68.00</tax>
+                <totalPrice>922.99</totalPrice>
+            </item>
+            <item id="ITEM-004" sku="CAS-SPG-001">
+                <name>Spigen Phone Case</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>19.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>1.60</tax>
+                <totalPrice>21.59</totalPrice>
+            </item>
+            <item id="ITEM-005" sku="CHG-ANK-001">
+                <name>Anker Fast Charger</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>24.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>2.00</tax>
+                <totalPrice>26.99</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>944.97</subtotal>
+            <discountAmount>45.00</discountAmount>
+            <taxAmount>71.60</taxAmount>
+            <shippingCost>12.00</shippingCost>
+            <grandTotal>983.57</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>UPS</carrier>
+            <trackingNumber>1Z9876543210</trackingNumber>
+            <method>Standard</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-003" customerId="CUST-2023-C-003" status="shipped" priority="high">
+        <orderInfo>
+            <orderDate>2024-01-22T09:15:00</orderDate>
+            <shipDate>2024-01-23T11:30:00</shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>Debit Card</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Michael Chen</name>
+            <email>michael.chen@email.com</email>
+            <phone>555-1003</phone>
+        </customer>
+        <shippingAddress>
+            <street>789 Technology Blvd</street>
+            <city>Newton</city>
+            <state>MA</state>
+            <zipCode>02458</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>789 Technology Blvd</street>
+            <city>Newton</city>
+            <state>MA</state>
+            <zipCode>02458</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-006" sku="TAB-APP-001">
+                <name>Apple iPad Pro 12.9"</name>
+                <category>Electronics</category>
+                <quantity>1</quantity>
+                <unitPrice>1099.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>88.00</tax>
+                <totalPrice>1187.99</totalPrice>
+            </item>
+            <item id="ITEM-007" sku="PEN-APP-001">
+                <name>Apple Pencil 2nd Gen</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>129.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>10.40</tax>
+                <totalPrice>140.39</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>1229.98</subtotal>
+            <discountAmount>0.00</discountAmount>
+            <taxAmount>98.40</taxAmount>
+            <shippingCost>0.00</shippingCost>
+            <grandTotal>1328.38</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>USPS</carrier>
+            <trackingNumber>9400111234567890</trackingNumber>
+            <method>Priority</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-004" customerId="CUST-2024-A-004" status="pending" priority="low">
+        <orderInfo>
+            <orderDate>2024-01-25T16:20:00</orderDate>
+            <shipDate></shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>Credit Card</paymentMethod>
+            <paymentStatus>pending</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Emily Rodriguez</name>
+            <email>emily.rodriguez@email.com</email>
+            <phone>555-1004</phone>
+        </customer>
+        <shippingAddress>
+            <street>321 Shopping Lane</street>
+            <city>Somerville</city>
+            <state>MA</state>
+            <zipCode>02144</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>321 Shopping Lane</street>
+            <city>Somerville</city>
+            <state>MA</state>
+            <zipCode>02144</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-008" sku="HDR-BOS-001">
+                <name>Bose QuietComfort Headphones</name>
+                <category>Audio</category>
+                <quantity>1</quantity>
+                <unitPrice>349.99</unitPrice>
+                <discount>0.15</discount>
+                <tax>25.20</tax>
+                <totalPrice>322.69</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>349.99</subtotal>
+            <discountAmount>52.50</discountAmount>
+            <taxAmount>25.20</taxAmount>
+            <shippingCost>8.00</shippingCost>
+            <grandTotal>330.69</grandTotal>
+        </totals>
+        <shipping>
+            <carrier></carrier>
+            <trackingNumber></trackingNumber>
+            <method>Standard</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-005" customerId="CUST-2024-B-005" status="completed" priority="medium">
+        <orderInfo>
+            <orderDate>2024-01-28T11:00:00</orderDate>
+            <shipDate>2024-01-29T09:45:00</shipDate>
+            <deliveryDate>2024-02-01T13:30:00</deliveryDate>
+            <paymentMethod>Apple Pay</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>David Thompson</name>
+            <email>david.thompson@email.com</email>
+            <phone>555-1005</phone>
+        </customer>
+        <shippingAddress>
+            <street>654 Digital Dr</street>
+            <city>Brookline</city>
+            <state>MA</state>
+            <zipCode>02445</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>654 Digital Dr</street>
+            <city>Brookline</city>
+            <state>MA</state>
+            <zipCode>02445</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-009" sku="MON-LG-001">
+                <name>LG UltraWide Monitor 34"</name>
+                <category>Electronics</category>
+                <quantity>1</quantity>
+                <unitPrice>599.99</unitPrice>
+                <discount>0.20</discount>
+                <tax>38.40</tax>
+                <totalPrice>518.39</totalPrice>
+            </item>
+            <item id="ITEM-010" sku="KEY-LOG-001">
+                <name>Logitech Mechanical Keyboard</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>149.99</unitPrice>
+                <discount>0.10</discount>
+                <tax>10.80</tax>
+                <totalPrice>145.79</totalPrice>
+            </item>
+            <item id="ITEM-011" sku="MAT-RAZ-001">
+                <name>Razer Gaming Mouse Pad</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>39.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>3.20</tax>
+                <totalPrice>43.19</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>789.97</subtotal>
+            <discountAmount>135.00</discountAmount>
+            <taxAmount>52.40</taxAmount>
+            <shippingCost>20.00</shippingCost>
+            <grandTotal>727.37</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>FedEx</carrier>
+            <trackingNumber>FDX9876543210</trackingNumber>
+            <method>Express</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-006" customerId="CUST-2023-C-006" status="cancelled" priority="low">
+        <orderInfo>
+            <orderDate>2024-02-01T13:30:00</orderDate>
+            <shipDate></shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>Credit Card</paymentMethod>
+            <paymentStatus>refunded</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Jessica Lee</name>
+            <email>jessica.lee@email.com</email>
+            <phone>555-1006</phone>
+        </customer>
+        <shippingAddress>
+            <street>987 Cancel St</street>
+            <city>Medford</city>
+            <state>MA</state>
+            <zipCode>02155</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>987 Cancel St</street>
+            <city>Medford</city>
+            <state>MA</state>
+            <zipCode>02155</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-012" sku="CAM-CAN-001">
+                <name>Canon EOS Camera</name>
+                <category>Electronics</category>
+                <quantity>1</quantity>
+                <unitPrice>1499.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>120.00</tax>
+                <totalPrice>1619.99</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>1499.99</subtotal>
+            <discountAmount>0.00</discountAmount>
+            <taxAmount>120.00</taxAmount>
+            <shippingCost>0.00</shippingCost>
+            <grandTotal>1619.99</grandTotal>
+        </totals>
+        <shipping>
+            <carrier></carrier>
+            <trackingNumber></trackingNumber>
+            <method></method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2023-007" customerId="CUST-2023-A-007" status="completed" priority="high">
+        <orderInfo>
+            <orderDate>2023-12-15T10:00:00</orderDate>
+            <shipDate>2023-12-16T08:30:00</shipDate>
+            <deliveryDate>2023-12-20T15:45:00</deliveryDate>
+            <paymentMethod>Bank Transfer</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Robert Wilson</name>
+            <email>robert.wilson@email.com</email>
+            <phone>555-1007</phone>
+        </customer>
+        <shippingAddress>
+            <street>147 Enterprise Way</street>
+            <city>Watertown</city>
+            <state>MA</state>
+            <zipCode>02472</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>147 Enterprise Way</street>
+            <city>Watertown</city>
+            <state>MA</state>
+            <zipCode>02472</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-013" sku="DES-HP-001">
+                <name>HP Desktop Computer</name>
+                <category>Electronics</category>
+                <quantity>2</quantity>
+                <unitPrice>799.99</unitPrice>
+                <discount>0.12</discount>
+                <tax>112.64</tax>
+                <totalPrice>1520.62</totalPrice>
+            </item>
+            <item id="ITEM-014" sku="MON-HP-001">
+                <name>HP 24" Monitor</name>
+                <category>Electronics</category>
+                <quantity>2</quantity>
+                <unitPrice>189.99</unitPrice>
+                <discount>0.12</discount>
+                <tax>26.78</tax>
+                <totalPrice>360.76</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>1979.96</subtotal>
+            <discountAmount>237.60</discountAmount>
+            <taxAmount>139.42</taxAmount>
+            <shippingCost>25.00</shippingCost>
+            <grandTotal>1906.78</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>UPS</carrier>
+            <trackingNumber>1Z1234567890</trackingNumber>
+            <method>Ground</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-008" customerId="CUST-2024-B-008" status="processing" priority="medium">
+        <orderInfo>
+            <orderDate>2024-02-05T15:45:00</orderDate>
+            <shipDate></shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>Google Pay</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Amanda Foster</name>
+            <email>amanda.foster@email.com</email>
+            <phone>555-1008</phone>
+        </customer>
+        <shippingAddress>
+            <street>258 Tech Plaza</street>
+            <city>Arlington</city>
+            <state>MA</state>
+            <zipCode>02474</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>258 Tech Plaza</street>
+            <city>Arlington</city>
+            <state>MA</state>
+            <zipCode>02474</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-015" sku="SPK-SON-001">
+                <name>Sony Bluetooth Speaker</name>
+                <category>Audio</category>
+                <quantity>3</quantity>
+                <unitPrice>79.99</unitPrice>
+                <discount>0.08</discount>
+                <tax>17.28</tax>
+                <totalPrice>238.25</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>239.97</subtotal>
+            <discountAmount>19.20</discountAmount>
+            <taxAmount>17.28</taxAmount>
+            <shippingCost>10.00</shippingCost>
+            <grandTotal>248.05</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>FedEx</carrier>
+            <trackingNumber></trackingNumber>
+            <method>Standard</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-009" customerId="CUST-2024-A-009" status="shipped" priority="high">
+        <orderInfo>
+            <orderDate>2024-02-10T09:20:00</orderDate>
+            <shipDate>2024-02-11T10:15:00</shipDate>
+            <deliveryDate></deliveryDate>
+            <paymentMethod>Credit Card</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Christopher Davis</name>
+            <email>christopher.davis@email.com</email>
+            <phone>555-1009</phone>
+        </customer>
+        <shippingAddress>
+            <street>369 Innovation Rd</street>
+            <city>Quincy</city>
+            <state>MA</state>
+            <zipCode>02169</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>369 Innovation Rd</street>
+            <city>Quincy</city>
+            <state>MA</state>
+            <zipCode>02169</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-016" sku="SSD-SAM-001">
+                <name>Samsung 1TB SSD</name>
+                <category>Storage</category>
+                <quantity>2</quantity>
+                <unitPrice>129.99</unitPrice>
+                <discount>0.15</discount>
+                <tax>18.20</tax>
+                <totalPrice>239.18</totalPrice>
+            </item>
+            <item id="ITEM-017" sku="RAM-COR-001">
+                <name>Corsair 32GB RAM Kit</name>
+                <category>Hardware</category>
+                <quantity>1</quantity>
+                <unitPrice>159.99</unitPrice>
+                <discount>0.10</discount>
+                <tax>11.52</tax>
+                <totalPrice>155.51</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>419.97</subtotal>
+            <discountAmount>55.00</discountAmount>
+            <taxAmount>29.72</taxAmount>
+            <shippingCost>12.00</shippingCost>
+            <grandTotal>406.69</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>USPS</carrier>
+            <trackingNumber>9400123456789012</trackingNumber>
+            <method>Priority</method>
+        </shipping>
+    </order>
+
+    <order id="ORD-2024-010" customerId="CUST-2023-C-010" status="completed" priority="low">
+        <orderInfo>
+            <orderDate>2024-02-12T12:30:00</orderDate>
+            <shipDate>2024-02-13T14:00:00</shipDate>
+            <deliveryDate>2024-02-16T11:20:00</deliveryDate>
+            <paymentMethod>PayPal</paymentMethod>
+            <paymentStatus>paid</paymentStatus>
+        </orderInfo>
+        <customer>
+            <name>Rachel Green</name>
+            <email>rachel.green@email.com</email>
+            <phone>555-1010</phone>
+        </customer>
+        <shippingAddress>
+            <street>741 Commerce Blvd</street>
+            <city>Waltham</city>
+            <state>MA</state>
+            <zipCode>02451</zipCode>
+            <country>USA</country>
+        </shippingAddress>
+        <billingAddress>
+            <street>741 Commerce Blvd</street>
+            <city>Waltham</city>
+            <state>MA</state>
+            <zipCode>02451</zipCode>
+            <country>USA</country>
+        </billingAddress>
+        <items>
+            <item id="ITEM-018" sku="CAB-USB-001">
+                <name>USB-C Cable 6ft</name>
+                <category>Accessories</category>
+                <quantity>5</quantity>
+                <unitPrice>12.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>5.20</tax>
+                <totalPrice>70.15</totalPrice>
+            </item>
+            <item id="ITEM-019" sku="HUB-USB-001">
+                <name>USB Hub 7-Port</name>
+                <category>Accessories</category>
+                <quantity>1</quantity>
+                <unitPrice>34.99</unitPrice>
+                <discount>0.00</discount>
+                <tax>2.80</tax>
+                <totalPrice>37.79</totalPrice>
+            </item>
+        </items>
+        <totals>
+            <subtotal>99.94</subtotal>
+            <discountAmount>0.00</discountAmount>
+            <taxAmount>8.00</taxAmount>
+            <shippingCost>5.00</shippingCost>
+            <grandTotal>112.94</grandTotal>
+        </totals>
+        <shipping>
+            <carrier>UPS</carrier>
+            <trackingNumber>1Z5555555555</trackingNumber>
+            <method>Ground</method>
+        </shipping>
+    </order>
+</orders>

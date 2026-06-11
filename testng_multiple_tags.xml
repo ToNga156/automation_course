@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Multiple Tags Suite">
+
+    <test name="Critical And High Tests">
+
+        <groups>
+            <run>
+                <include name="critical"/>
+                <include name="high"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="tests.AlertTest"/>
+            <class name="tests.DatatableTest"/>
+            <class name="tests.InteractionsTest"/>
+            <class name="tests.LazadaTest"/>
+            <class name="tests.ResizableTest"/>
+        </classes>
+
+    </test>
+
+</suite>
